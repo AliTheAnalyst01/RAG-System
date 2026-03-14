@@ -1,0 +1,10 @@
+This is a sample text file for testing the document loader.
+
+It contains multiple paragraphs and lines of text.
+
+Here are some key points:
+- Point 1: Text extraction should work correctly
+- Point 2: Metadata should be properly extracted
+- Point 3: Encoding should be handled gracefully
+
+The document loader should extract all this content correctly.

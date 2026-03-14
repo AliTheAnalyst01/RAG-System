@@ -1,0 +1,12 @@
+{
+  "title": "Sample JSON Document",
+  "content": "This is a sample JSON file for testing the document loader. It contains structured data with a content field that should be extracted as the main text.",
+  "author": "Test Author",
+  "date": "2024-01-01",
+  "tags": ["test", "json", "document-loader"],
+  "description": "A sample JSON document for testing purposes",
+  "metadata": {
+    "version": "1.0",
+    "type": "sample"
+  }
+}

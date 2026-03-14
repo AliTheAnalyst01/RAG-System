@@ -1,0 +1,38 @@
+         332237 function calls (304051 primitive calls) in 0.277 seconds
+
+   Ordered by: cumulative time
+   List reduced from 667 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       30    0.000    0.000    0.209    0.007 /usr/lib/python3.13/concurrent/futures/thread.py:54(run)
+       30    0.000    0.000    0.208    0.007 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/utils/_contextlib.py:117(decorate_context)
+       30    0.000    0.000    0.208    0.007 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/autograd/grad_mode.py:287(__exit__)
+       30    0.002    0.000    0.207    0.007 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/sentence_transformers/SentenceTransformer.py:856(encode)
+       30    0.000    0.000    0.119    0.004 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/sentence_transformers/SentenceTransformer.py:1161(forward)
+  3480/90    0.003    0.000    0.118    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py:1771(_wrapped_call_impl)
+  3480/90    0.004    0.000    0.118    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py:1779(_call_impl)
+       30    0.000    0.000    0.114    0.004 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/sentence_transformers/models/Transformer.py:238(forward)
+       30    0.001    0.000    0.113    0.004 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py:878(forward)
+     31/2    0.000    0.000    0.077    0.038 /usr/lib/python3.13/selectors.py:435(select)
+       30    0.001    0.000    0.075    0.003 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py:608(forward)
+      180    0.000    0.000    0.074    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/modeling_layers.py:60(__call__)
+  540/180    0.001    0.000    0.073    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/utils/deprecation.py:120(wrapped_func)
+      180    0.000    0.000    0.072    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py:546(forward)
+       60    0.000    0.000    0.067    0.001 /home/faizan/Development/Rag_system_task/src/rag_system/evaluator.py:307(_evaluate_single_query)
+       60    0.000    0.000    0.066    0.001 /home/faizan/Development/Rag_system_task/src/rag_system/evaluator.py:340(_retrieve_documents)
+      120    0.000    0.000    0.066    0.001 /usr/lib/python3.13/asyncio/events.py:87(_run)
+       60    0.001    0.000    0.066    0.001 /home/faizan/Development/Rag_system_task/src/rag_system/retrieval.py:353(retrieve)
+      120    0.000    0.000    0.066    0.001 {method 'run' of '_contextvars.Context' objects}
+       30    0.000    0.000    0.064    0.002 <stdin>:16(main)
+       30    0.000    0.000    0.064    0.002 /home/faizan/Development/Rag_system_task/src/rag_system/evaluator.py:232(run_evaluation)
+       60    0.001    0.000    0.058    0.001 /home/faizan/Development/Rag_system_task/src/rag_system/retrieval.py:159(retrieve)
+     1110    0.001    0.000    0.055    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/linear.py:130(forward)
+     1110    0.054    0.000    0.054    0.000 {built-in method torch._C._nn.linear}
+      180    0.001    0.000    0.049    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/pytorch_utils.py:182(apply_chunking_to_forward)
+      180    0.000    0.000    0.042    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py:595(feed_forward_chunk)
+       30    0.000    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/tenacity/__init__.py:330(wrapped_f)
+       30    0.000    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py:1244(to)
+  3720/30    0.014    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py:927(_apply)
+       30    0.000    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/tenacity/__init__.py:467(__call__)
+
+

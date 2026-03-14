@@ -1,0 +1,6 @@
+Troubleshooting Notes
+
+If you see an encoding error, try reading the file with latin-1 or cp1252.
+If the embedding model fails to download, clear the cache directory and retry.
+If Redis is unavailable, the system should continue without caching.
+If the vector database is offline, retrieval may fail and return no results.

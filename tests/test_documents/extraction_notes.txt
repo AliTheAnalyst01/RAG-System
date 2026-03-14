@@ -1,0 +1,5 @@
+Extraction Notes
+
+Text extraction should work for plain text, Markdown, and HTML documents.
+Metadata should be preserved alongside extracted text.
+Scripts and styles should be removed when extracting HTML content.

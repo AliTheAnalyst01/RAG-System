@@ -1,0 +1,633 @@
+{
+  "run_id": "20260114_202826",
+  "timestamp": "2026-01-14T20:28:27.020821",
+  "per_query": {
+    "precision@5": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "precision@10": [
+      0.125,
+      0.125,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.125,
+      0.125,
+      0.125,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.125,
+      0.14285714285714285
+    ],
+    "latency": [
+      0.0039305379996221745,
+      0.0026826430002984125,
+      0.002997564000907005,
+      0.0022565749986824812,
+      0.001957725000465871,
+      0.002349087999391486,
+      0.0024005880004551727,
+      0.002858378999007982,
+      0.003843158001473057,
+      0.005033495001043775,
+      0.00499663399932615,
+      0.004274326000086148,
+      0.0045239729988679755,
+      0.004737228000522009,
+      0.009036340999955428
+    ]
+  },
+  "summary": {
+    "total_queries": 15,
+    "throughput_qps": 238.33525682666217,
+    "avg_latency_seconds": 0.003858550333340342,
+    "latency_percentiles": {
+      "p50": 0.003843158001473057,
+      "p95": 0.006234348800717267,
+      "p99": 0.008475942560107794
+    }
+  },
+  "retrieval_metrics": {
+    "precision@5": 0.2,
+    "recall@5": 1.0,
+    "ndcg@5": 0.9753953169047639,
+    "precision@10": 0.1357142857142857,
+    "recall@10": 1.0,
+    "ndcg@10": 0.9753953169047639,
+    "mrr": 0.9666666666666667
+  },
+  "answer_metrics": {},
+  "hallucination_metrics": {
+    "missing_sources": 0.0,
+    "missing_citations": 0.0,
+    "low_support_overlap": 0.0,
+    "potential_hallucination": 0.0
+  },
+  "cost_metrics": {
+    "average_cost_per_query": 0.0,
+    "projected_monthly_cost": 0.0
+  },
+  "query_results": [
+    {
+      "query": "What are the key points listed in the sample text file?",
+      "expected_answer_contains": [
+        "Point 1",
+        "Point 2",
+        "Point 3"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/sample.txt"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/guide.md",
+        "test_docs/faq.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0039305379996221745,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.125,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Which function is shown in the markdown code example?",
+      "expected_answer_contains": [
+        "hello_world"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/sample.md"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/sample.html",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/guide.md",
+        "test_docs/faq.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0026826430002984125,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.125,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "List any item from the markdown numbered list.",
+      "expected_answer_contains": [
+        "First item"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/sample.md"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/sample.html",
+        "test_docs/sample_array.json",
+        "test_docs/guide.md",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.002997564000907005,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What should be removed when extracting HTML content?",
+      "expected_answer_contains": [
+        "script",
+        "style"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/sample.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.html",
+        "test_docs/sample.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.md",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/troubleshooting.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0022565749986824812,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What does the HTML sample mention about inline code?",
+      "expected_answer_contains": [
+        "inline code"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/sample.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.html",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/guide.md",
+        "test_docs/sample_array.json",
+        "test_docs/troubleshooting.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.001957725000465871,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.125,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What is the sample JSON file about?",
+      "expected_answer_contains": [
+        "sample JSON",
+        "document loader"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/sample.json"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.txt",
+        "test_docs/sample.md",
+        "test_docs/faq.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/troubleshooting.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.002349087999391486,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.125,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Give one line from the JSON array sample.",
+      "expected_answer_contains": [
+        "First line of text"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/sample_array.json"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample_array.json",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.md",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/faq.txt",
+        "test_docs/troubleshooting.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0024005880004551727,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.125,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What are the three main stages of RAG mentioned in the long sample?",
+      "expected_answer_contains": [
+        "retrieval",
+        "augmentation",
+        "generation"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/long_sample.txt"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/sample.json",
+        "test_docs/sample.txt",
+        "test_docs/sample.md",
+        "test_docs/faq.txt",
+        "test_docs/guide.md"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.002858378999007982,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How does fixed-size chunking differ from semantic chunking?",
+      "expected_answer_contains": [
+        "fixed-size",
+        "semantic"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/long_sample.txt"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/guide.md",
+        "test_docs/sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/troubleshooting.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.003843158001473057,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What does the guide say MRR measures?",
+      "expected_answer_contains": [
+        "rewards",
+        "relevant",
+        "early"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/guide.md"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/guide.md",
+        "test_docs/sample.json",
+        "test_docs/faq.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample.html",
+        "test_docs/sample.md"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.005033495001043775,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Which endpoint exposes metrics for Prometheus?",
+      "expected_answer_contains": [
+        "/metrics"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/faq.txt"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/faq.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/guide.md",
+        "test_docs/sample.json",
+        "test_docs/sample.md",
+        "test_docs/sample.txt",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.00499663399932615,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How long are responses cached?",
+      "expected_answer_contains": [
+        "300 seconds"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/faq.txt"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/faq.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/troubleshooting.txt",
+        "test_docs/guide.md",
+        "test_docs/sample.json",
+        "test_docs/sample.txt",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.004274326000086148,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What should you try if encoding errors occur?",
+      "expected_answer_contains": [
+        "latin-1",
+        "cp1252"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/troubleshooting.txt"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/troubleshooting.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample.html",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0045239729988679755,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What happens if Redis is unavailable?",
+      "expected_answer_contains": [
+        "continue",
+        "without caching"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/troubleshooting.txt"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/faq.txt",
+        "test_docs/troubleshooting.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample_array.json",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.004737228000522009,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 0.6309297535714575,
+        "precision@10": 0.125,
+        "recall@10": 1.0,
+        "ndcg@10": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What does precision measure?",
+      "expected_answer_contains": [
+        "retrieved",
+        "relevant"
+      ],
+      "relevant_doc_ids": [
+        "test_docs/guide.md"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/guide.md",
+        "test_docs/long_sample.txt",
+        "test_docs/faq.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.txt",
+        "test_docs/troubleshooting.txt",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.009036340999955428,
+      "retrieval_metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "ndcg@5": 1.0,
+        "precision@10": 0.14285714285714285,
+        "recall@10": 1.0,
+        "ndcg@10": 1.0,
+        "mrr": 1.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    }
+  ],
+  "profiling": {
+    "profile_path": "/home/faizan/Development/Rag_system_task/data/evaluation/profile_20260114_202826.txt",
+    "top_functions": [
+      "-       195    0.001    0.000    0.004    0.000 /usr/lib/python3.13/json/decoder.py:340(decode)",
+      "-        15    0.000    0.000    0.004    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/grpc/query.py:248(near_vector)",
+      "-        15    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/redis/commands/core.py:1917(get)",
+      "-        15    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/redis/client.py:656(execute_command)",
+      "-        15    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/redis/client.py:659(_execute_command)",
+      "-       195    0.003    0.000    0.003    0.000 /usr/lib/python3.13/json/decoder.py:351(raw_decode)",
+      "-        15    0.002    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/rank_bm25.py:107(get_scores)",
+      "-        75    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/validator.py:22(_validate_input)"
+    ]
+  },
+  "baseline_comparison": {
+    "available": false
+  }
+}

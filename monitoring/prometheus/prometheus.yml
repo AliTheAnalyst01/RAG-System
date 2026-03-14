@@ -1,0 +1,29 @@
+# Prometheus configuration for RAG System
+# Scrapes metrics from the RAG API service
+
+global:
+  scrape_interval: 15s  # How often to scrape targets
+  evaluation_interval: 15s  # How often to evaluate rules
+  external_labels:
+    cluster: 'rag-system'
+    environment: 'production'
+
+# Scrape configurations - defines targets to scrape
+scrape_configs:
+  # Scrape Prometheus itself
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+        labels:
+          service: 'prometheus'
+
+  # Scrape RAG API metrics endpoint
+  - job_name: 'rag-api'
+    static_configs:
+      - targets: ['rag-api:8000']
+        labels:
+          service: 'rag-api'
+          instance: 'rag-api-1'
+    metrics_path: '/metrics'
+    scrape_interval: 15s
+    scrape_timeout: 10s

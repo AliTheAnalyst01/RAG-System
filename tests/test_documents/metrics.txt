@@ -1,0 +1,6 @@
+Metrics Reference
+
+Precision is the fraction of retrieved items that are relevant.
+Recall is the fraction of relevant items that were retrieved.
+MRR (Mean Reciprocal Rank) rewards systems that return a relevant result early.
+NDCG discounts lower-ranked results so top hits matter more.

@@ -1,0 +1,112 @@
+[
+  {
+    "query": "Which documents mention text extraction for different formats?",
+    "expected_answer_contains": ["text extraction"],
+    "relevant_doc_ids": [
+      "test_docs/sample.txt",
+      "test_docs/sample.md",
+      "test_docs/sample.html",
+      "test_docs/extraction_notes.txt"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents mention metadata extraction or preservation?",
+    "expected_answer_contains": ["metadata"],
+    "relevant_doc_ids": [
+      "test_docs/sample.txt",
+      "test_docs/extraction_notes.txt"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents mention bold or italic text?",
+    "expected_answer_contains": ["bold", "italic"],
+    "relevant_doc_ids": [
+      "test_docs/sample.md",
+      "test_docs/sample.html"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents mention inline code or code blocks?",
+    "expected_answer_contains": ["code"],
+    "relevant_doc_ids": [
+      "test_docs/sample.md",
+      "test_docs/sample.html"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents describe JSON content or arrays?",
+    "expected_answer_contains": ["JSON"],
+    "relevant_doc_ids": [
+      "test_docs/sample.json",
+      "test_docs/sample_array.json"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents list the three stages of RAG?",
+    "expected_answer_contains": ["retrieval", "augmentation", "generation"],
+    "relevant_doc_ids": ["test_docs/long_sample.txt"],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "How does fixed-size chunking differ from semantic chunking?",
+    "expected_answer_contains": ["fixed-size", "semantic"],
+    "relevant_doc_ids": ["test_docs/long_sample.txt"],
+    "difficulty_level": "medium"
+  },
+  {
+    "query": "Which documents define precision and recall?",
+    "expected_answer_contains": ["precision", "recall"],
+    "relevant_doc_ids": [
+      "test_docs/guide.md",
+      "test_docs/long_sample.txt",
+      "test_docs/metrics.txt"
+    ],
+    "difficulty_level": "medium"
+  },
+  {
+    "query": "Which documents define MRR or NDCG?",
+    "expected_answer_contains": ["MRR", "NDCG"],
+    "relevant_doc_ids": [
+      "test_docs/guide.md",
+      "test_docs/long_sample.txt",
+      "test_docs/metrics.txt"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents mention vector search or embeddings?",
+    "expected_answer_contains": ["vector", "embeddings"],
+    "relevant_doc_ids": [
+      "test_docs/guide.md",
+      "test_docs/long_sample.txt"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents mention caching or Redis?",
+    "expected_answer_contains": ["cache", "Redis"],
+    "relevant_doc_ids": [
+      "test_docs/faq.txt",
+      "test_docs/troubleshooting.txt",
+      "test_docs/guide.md"
+    ],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents mention /metrics or Prometheus?",
+    "expected_answer_contains": ["/metrics", "Prometheus"],
+    "relevant_doc_ids": ["test_docs/faq.txt"],
+    "difficulty_level": "easy"
+  },
+  {
+    "query": "Which documents mention encoding errors and alternative encodings?",
+    "expected_answer_contains": ["latin-1", "cp1252"],
+    "relevant_doc_ids": ["test_docs/troubleshooting.txt"],
+    "difficulty_level": "easy"
+  }
+]

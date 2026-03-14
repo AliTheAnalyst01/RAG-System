@@ -1,0 +1,17 @@
+# Retrieval Configuration
+# Hybrid retrieval weights and settings
+
+retrieval:
+  # Weights for combining BM25 and vector search
+  # Must sum to 1.0
+  bm25_weight: 0.3
+  vector_weight: 0.7
+  
+  # Reciprocal Rank Fusion constant
+  rrf_k: 60
+  
+  # Default top-k results
+  default_top_k: 20
+  
+  # Whether to normalize scores before combining
+  normalize_scores: true

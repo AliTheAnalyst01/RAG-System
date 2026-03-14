@@ -1,0 +1,1245 @@
+{
+  "run_id": "20260114_201623",
+  "timestamp": "2026-01-14T20:16:23.653286",
+  "per_query": {
+    "precision@5": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "precision@10": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "latency": [
+      0.08233917300094618,
+      0.007997353999599,
+      0.006588320999071584,
+      0.006517087998872739,
+      0.007041357999696629,
+      0.006289414999628207,
+      0.00627322299988009,
+      0.006894891999763786,
+      0.006334143999993103,
+      0.006592359000933357,
+      0.006755317999704857,
+      0.0067044630013697315,
+      0.006659710999883828,
+      0.006465933000072255,
+      0.006357275000482332,
+      0.006356327001412865,
+      0.006503852000605548,
+      0.006215375999090611,
+      0.006286744999670191,
+      0.0069761400009156205,
+      0.007002585000009276,
+      0.007133103001251584,
+      0.006908883000505739,
+      0.007745282999167102,
+      0.006774793999284157,
+      0.0070318699999916134,
+      0.007748939999146387,
+      0.006369245998939732,
+      0.006577878999451059,
+      0.006408123001165222
+    ]
+  },
+  "summary": {
+    "total_queries": 30,
+    "throughput_qps": 106.89518862641764,
+    "avg_latency_seconds": 0.009261639100016813,
+    "latency_percentiles": {
+      "p50": 0.006626035000408592,
+      "p95": 0.007885567699395322,
+      "p99": 0.06078004549055555
+    }
+  },
+  "retrieval_metrics": {
+    "precision@5": 0.0,
+    "recall@5": 0.0,
+    "ndcg@5": 0.0,
+    "precision@10": 0.0,
+    "recall@10": 0.0,
+    "ndcg@10": 0.0,
+    "mrr": 0.0
+  },
+  "answer_metrics": {},
+  "hallucination_metrics": {
+    "missing_sources": 0.0,
+    "missing_citations": 0.0,
+    "low_support_overlap": 0.0,
+    "potential_hallucination": 0.0
+  },
+  "cost_metrics": {
+    "average_cost_per_query": 0.0,
+    "projected_monthly_cost": 0.0
+  },
+  "query_results": [
+    {
+      "query": "How do you start the Python interactive interpreter?",
+      "expected_answer_contains": [
+        "interactive",
+        "prompt",
+        ">>>"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/interpreter.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.08233917300094618,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What is a list comprehension and why is it useful?",
+      "expected_answer_contains": [
+        "list comprehension",
+        "compact"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/datastructures.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.007997353999599,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How are exceptions handled in Python?",
+      "expected_answer_contains": [
+        "try",
+        "except",
+        "raise"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/errors.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.json",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006588320999071584,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What does the json module provide?",
+      "expected_answer_contains": [
+        "JSON",
+        "encode",
+        "decode"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/json.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006517087998872739,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How do you get the current date and time in Python?",
+      "expected_answer_contains": [
+        "datetime",
+        "now"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/datetime.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.007041357999696629,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What is the purpose of the itertools module?",
+      "expected_answer_contains": [
+        "iterator",
+        "tools"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/itertools.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006289414999628207,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What does the range() function return?",
+      "expected_answer_contains": [
+        "sequence",
+        "numbers"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/functions.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.json",
+        "test_docs/sample.md",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.00627322299988009,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What are dictionaries used for in Python?",
+      "expected_answer_contains": [
+        "mapping",
+        "key",
+        "value"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/datastructures.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample.html",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006894891999763786,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What is a class in Python?",
+      "expected_answer_contains": [
+        "class",
+        "object",
+        "attributes"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/classes.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.html",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006334143999993103,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Name one notable feature in Python 3.12.",
+      "expected_answer_contains": [
+        "3.12"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/whatsnew/3.12.html"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/sample.json",
+        "test_docs/sample_array.json",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006592359000933357,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How would you parse a JSON string and then loop over its items?",
+      "expected_answer_contains": [
+        "json.loads",
+        "for",
+        "items"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/json.html",
+        "python_docs/tutorial/controlflow.html"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/sample_array.json",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006755317999704857,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "If you open a file path from os.path, how do you handle errors safely?",
+      "expected_answer_contains": [
+        "try",
+        "except",
+        "OSError"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/os.html",
+        "python_docs/tutorial/errors.html"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/sample.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0067044630013697315,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How can list comprehensions replace a for-loop with a filter condition?",
+      "expected_answer_contains": [
+        "list comprehension",
+        "for",
+        "if"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/datastructures.html",
+        "python_docs/tutorial/controlflow.html"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/sample.json",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006659710999883828,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How do you use regex to extract dates and then convert them to datetime objects?",
+      "expected_answer_contains": [
+        "re",
+        "datetime",
+        "strptime"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/howto/regex.html",
+        "python_docs/library/datetime.html"
+      ],
+      "difficulty_level": "hard",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006465933000072255,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How can itertools.chain be combined with sum() to aggregate values?",
+      "expected_answer_contains": [
+        "itertools.chain",
+        "sum"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/itertools.html",
+        "python_docs/library/functions.html"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006357275000482332,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Who won the FIFA World Cup in 2018?",
+      "expected_answer_contains": [
+        "not in dataset"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.html",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006356327001412865,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Explain quantum entanglement in simple terms.",
+      "expected_answer_contains": [
+        "not in dataset"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006503852000605548,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What is the capital of Brazil?",
+      "expected_answer_contains": [
+        "not in dataset"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006215375999090611,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Give me the recipe for apple pie.",
+      "expected_answer_contains": [
+        "not in dataset"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006286744999670191,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What is the stock price of AAPL today?",
+      "expected_answer_contains": [
+        "not in dataset"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/sample.json",
+        "test_docs/sample.md",
+        "test_docs/sample_array.json",
+        "test_docs/sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0069761400009156205,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Tell me about Java.",
+      "expected_answer_contains": [
+        "clarify"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.007002585000009276,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Explain models.",
+      "expected_answer_contains": [
+        "clarify"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.007133103001251584,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How do I use modules?",
+      "expected_answer_contains": [
+        "clarify"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006908883000505739,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "What is the best way to handle errors?",
+      "expected_answer_contains": [
+        "clarify"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.json",
+        "test_docs/sample.md",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.007745282999167102,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Describe lists.",
+      "expected_answer_contains": [
+        "clarify"
+      ],
+      "relevant_doc_ids": [],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006774793999284157,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": null,
+        "ndcg@5": null,
+        "precision@10": 0.0,
+        "recall@10": null,
+        "ndcg@10": null,
+        "mrr": null
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "json?",
+      "expected_answer_contains": [
+        "JSON"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/json.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/sample.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.html",
+        "test_docs/sample.md",
+        "test_docs/sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.0070318699999916134,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "In Python, when iterating over a list of values, how can I selectively include only even numbers, avoid index errors, and build a new list efficiently without writing a long loop?",
+      "expected_answer_contains": [
+        "list comprehension",
+        "for",
+        "if"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/datastructures.html",
+        "python_docs/tutorial/controlflow.html"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample_array.json",
+        "test_docs/sample.html",
+        "test_docs/sample.txt",
+        "test_docs/sample.json"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.007748939999146387,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "How to defin a classs in pythn?",
+      "expected_answer_contains": [
+        "class",
+        "Python"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/tutorial/classes.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample.json",
+        "test_docs/sample_array.json",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006369245998939732,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "Regex for ^\\d{4}-\\d{2}-\\d{2}$ in Python?",
+      "expected_answer_contains": [
+        "re",
+        "\\d"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/howto/regex.html"
+      ],
+      "difficulty_level": "medium",
+      "retrieved_doc_ids": [
+        "test_docs/sample.md",
+        "test_docs/sample_array.json",
+        "test_docs/sample.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.html",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006577878999451059,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    },
+    {
+      "query": "date/time??",
+      "expected_answer_contains": [
+        "datetime",
+        "date",
+        "time"
+      ],
+      "relevant_doc_ids": [
+        "python_docs/library/datetime.html"
+      ],
+      "difficulty_level": "easy",
+      "retrieved_doc_ids": [
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/long_sample.txt",
+        "test_docs/sample.json",
+        "test_docs/sample.txt",
+        "test_docs/sample.md",
+        "test_docs/sample_array.json",
+        "test_docs/sample.html"
+      ],
+      "answer": "",
+      "sources": [],
+      "latency_seconds": 0.006408123001165222,
+      "retrieval_metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "ndcg@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "ndcg@10": 0.0,
+        "mrr": 0.0
+      },
+      "answer_metrics": {},
+      "hallucination_flags": {},
+      "errors": []
+    }
+  ],
+  "profiling": {
+    "profile_path": "/home/faizan/Development/Rag_system_task/data/evaluation/profile_20260114_201623.txt",
+    "top_functions": [
+      "-      1110    0.001    0.000    0.055    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/linear.py:130(forward)",
+      "-      1110    0.054    0.000    0.054    0.000 {built-in method torch._C._nn.linear}",
+      "-       180    0.001    0.000    0.049    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/pytorch_utils.py:182(apply_chunking_to_forward)",
+      "-       180    0.000    0.000    0.042    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/transformers/models/bert/modeling_bert.py:595(feed_forward_chunk)",
+      "-        30    0.000    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/tenacity/__init__.py:330(wrapped_f)",
+      "-        30    0.000    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py:1244(to)",
+      "-   3720/30    0.014    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py:927(_apply)",
+      "-        30    0.000    0.000    0.040    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/tenacity/__init__.py:467(__call__)"
+    ]
+  },
+  "baseline_comparison": {
+    "available": false
+  }
+}

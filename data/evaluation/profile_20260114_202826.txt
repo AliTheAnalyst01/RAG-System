@@ -1,0 +1,38 @@
+         37093 function calls (34751 primitive calls) in 0.058 seconds
+
+   Ordered by: cumulative time
+   List reduced from 337 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       15    0.000    0.000    0.058    0.004 /home/faizan/Development/Rag_system_task/src/rag_system/evaluator.py:307(_evaluate_single_query)
+       15    0.000    0.000    0.057    0.004 /home/faizan/Development/Rag_system_task/src/rag_system/evaluator.py:340(_retrieve_documents)
+       15    0.001    0.000    0.057    0.004 /home/faizan/Development/Rag_system_task/src/rag_system/retrieval.py:353(retrieve)
+       15    0.001    0.000    0.049    0.003 /home/faizan/Development/Rag_system_task/src/rag_system/retrieval.py:159(retrieve)
+       15    0.000    0.000    0.041    0.003 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/tenacity/__init__.py:330(wrapped_f)
+       15    0.000    0.000    0.040    0.003 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/tenacity/__init__.py:467(__call__)
+       15    0.001    0.000    0.039    0.003 /home/faizan/Development/Rag_system_task/src/rag_system/vector_store.py:238(semantic_search)
+       15    0.000    0.000    0.033    0.002 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/queries/near_vector/query/executor.py:306(near_vector)
+       15    0.000    0.000    0.027    0.002 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/connect/executor.py:71(execute)
+       15    0.000    0.000    0.018    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/connect/v4.py:952(grpc_search)
+       15    0.000    0.000    0.018    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/retry.py:41(with_exponential_backoff)
+       15    0.000    0.000    0.018    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/grpc/_channel.py:1154(__call__)
+       15    0.015    0.001    0.018    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/grpc/_channel.py:1116(_blocking)
+       15    0.000    0.000    0.009    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/queries/near_vector/query/executor.py:357(resp)
+       15    0.000    0.000    0.009    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/queries/base_executor.py:485(_result_to_generative_return)
+       15    0.001    0.000    0.009    0.001 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/queries/base_executor.py:467(_result_to_generative_query_return)
+      180    0.001    0.000    0.008    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/queries/base_executor.py:361(__result_to_generative_object)
+       15    0.000    0.000    0.006    0.000 /home/faizan/Development/Rag_system_task/src/rag_system/embedding_manager.py:173(embed_text)
+       15    0.000    0.000    0.006    0.000 /home/faizan/Development/Rag_system_task/src/rag_system/embedding_manager.py:120(_get_from_cache)
+      180    0.001    0.000    0.005    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/queries/base_executor.py:306(__parse_nonref_properties_result)
+      195    0.000    0.000    0.004    0.000 /usr/lib/python3.13/json/__init__.py:299(loads)
+       15    0.001    0.000    0.004    0.000 /home/faizan/Development/Rag_system_task/src/rag_system/retrieval.py:73(retrieve)
+      195    0.001    0.000    0.004    0.000 /usr/lib/python3.13/json/decoder.py:340(decode)
+       15    0.000    0.000    0.004    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/collections/grpc/query.py:248(near_vector)
+       15    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/redis/commands/core.py:1917(get)
+       15    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/redis/client.py:656(execute_command)
+       15    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/redis/client.py:659(_execute_command)
+      195    0.003    0.000    0.003    0.000 /usr/lib/python3.13/json/decoder.py:351(raw_decode)
+       15    0.002    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/rank_bm25.py:107(get_scores)
+       75    0.000    0.000    0.003    0.000 /home/faizan/Development/Rag_system_task/.venv/lib/python3.13/site-packages/weaviate/validator.py:22(_validate_input)
+
+

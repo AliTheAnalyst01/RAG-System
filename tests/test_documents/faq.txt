@@ -1,0 +1,9 @@
+System FAQ
+
+This document describes a small demo system.
+
+Caching: Responses are cached in Redis for 300 seconds.
+Rate limiting: Requests are limited to 100 per minute.
+Health check: The health endpoint is /health and returns status info.
+Metrics: The metrics endpoint is /metrics for Prometheus scraping.
+Logging: Requests should include a request ID for tracing.

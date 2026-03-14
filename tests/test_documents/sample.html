@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sample HTML Document</title>
+    <style>
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <h1>Sample HTML Document</h1>
+    
+    <p>This is a sample HTML file for testing the document loader.</p>
+    
+    <h2>Features</h2>
+    
+    <ul>
+        <li>Text extraction from HTML</li>
+        <li>Support for <strong>bold</strong> and <em>italic</em> text</li>
+        <li>Removal of script and style tags</li>
+    </ul>
+    
+    <p>This paragraph contains <a href="https://example.com">a link</a> and some <code>inline code</code>.</p>
+    
+    <script>
+        // This script tag should be removed
+        console.log("This should not appear in extracted text");
+    </script>
+    
+    <h2>Conclusion</h2>
+    
+    <p>The document loader should extract only the visible text content, removing scripts and styles.</p>
+</body>
+</html>
